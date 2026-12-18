@@ -1,0 +1,720 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Soul Society Special Delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-effects" aria-hidden="true">
+
+        <div class="purple-energy"></div>
+        <div class="blue-energy"></div>
+
+        <div id="petals"></div>
+
+        <svg class="ambient-lightning"
+             viewBox="0 0 200 800"
+             preserveAspectRatio="none">
+
+            <path class="lightning-glow"
+                  d="M190 0 L100 130 L150 115
+                     L45 290 L90 270 L15 440"/>
+
+            <path class="lightning-core"
+                  d="M190 0 L100 130 L150 115
+                     L45 290 L90 270 L15 440"/>
+
+            <path class="lightning-branch"
+                  d="M100 130 L40 100 L10 160
+                     M45 290 L135 350 L95 420"/>
+
+        </svg>
+
+    </div>
+
+
+    <!-- SCREEN 1: Special Delivery -->
+    <main id="screen-one" class="screen active">
+
+        <header class="delivery-heading">
+
+            <p class="society-title">
+                SOUL SOCIETY
+            </p>
+
+            <div class="gold-divider">
+                <span></span>
+            </div>
+
+            <h1>A Special Delivery</h1>
+
+            <p class="recipient">
+                Exclusively for Aiden
+            </p>
+
+        </header>
+
+
+        <!-- Interactive Envelope -->
+        <div id="envelope" class="envelope">
+
+            <!-- Envelope interior -->
+            <div class="envelope-interior"></div>
+
+            <!-- Envelope body -->
+            <img
+                src="images/envelope.png"
+                class="envelope-body"
+                alt="Soul Society envelope"
+            >
+
+            <!-- Movable envelope flap -->
+            <div class="envelope-flap"></div>
+
+            <!-- Interactive Wax Seal -->
+            <button
+                id="wax-seal"
+                class="wax-seal"
+                type="button"
+                aria-label="Unseal your special delivery">
+
+                <img
+                    src="images/seal-blue.png"
+                    alt=""
+                >
+
+                <!-- Cracking effect -->
+                <svg class="seal-cracks"
+                     viewBox="0 0 100 100"
+                     aria-hidden="true">
+
+                    <path d="M48 3 L39 28 L56 46
+                             L40 67 L51 97
+                             M56 46 L94 30
+                             M40 67 L6 78"/>
+
+                </svg>
+
+            </button>
+
+            <!-- Spiritual Release Effects -->
+            <div id="seal-particles"
+                 aria-hidden="true"></div>
+
+            <svg id="seal-lightning"
+                 viewBox="0 0 600 400"
+                 preserveAspectRatio="none"
+                 aria-hidden="true">
+
+                <path class="lightning-glow"
+                      d="M600 0 L470 100 L510 90
+                         L360 190 L410 180 L300 255"/>
+
+                <path class="lightning-core"
+                      d="M600 0 L470 100 L510 90
+                         L360 190 L410 180 L300 255"/>
+
+            </svg>
+
+        </div>
+
+
+        <p id="instruction" class="instruction">
+            Touch the seal to unseal your delivery.
+        </p>
+
+        <p class="delivery-footer">
+            A CHRISTMAS SPECIAL DELIVERY
+        </p>
+
+    </main>
+
+
+
+<!-- =====================================
+     SCREEN 2: CHRISTMAS REVEAL
+====================================== -->
+
+<section id="screen-two"
+         class="screen christmas-screen"
+         hidden>
+
+    <div class="christmas-poster">
+
+        <!-- Purple Spiritual Aura -->
+
+        <div class="character-aura purple-aura"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- Blue Spiritual Aura -->
+
+        <div class="character-aura blue-aura"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- Character Artwork -->
+
+        <div class="character-layer">
+
+            <img
+                src="images/characters.png"
+                class="christmas-characters"
+                alt="Sierra and Aiden standing back to back"
+            >
+
+        </div>
+
+
+        <!-- Foreground Sakura -->
+
+        <div id="christmas-petals"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- Foreground Lightning -->
+
+        <svg class="christmas-lightning"
+             viewBox="0 0 200 700"
+             preserveAspectRatio="none"
+             aria-hidden="true">
+
+            <path class="lightning-glow"
+                  d="M190 0 L100 120
+                     L145 105 L55 250
+                     L95 235 L20 390"/>
+
+            <path class="lightning-core"
+                  d="M190 0 L100 120
+                     L145 105 L55 250
+                     L95 235 L20 390"/>
+
+            <path class="lightning-branch"
+                  d="M100 120 L35 90
+                     L10 160
+                     M55 250 L135 310
+                     L85 410"/>
+
+        </svg>
+
+
+        <!-- Spiritual Particles -->
+
+        <div id="christmas-particles"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- Christmas Lettering Overlay -->
+
+        <div class="christmas-title-layer">
+
+            <img
+                src="images/christmas-title.png"
+                class="christmas-title-image"
+                alt="Merry Christmas to You, Aiden"
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- Navigation -->
+
+    <nav class="christmas-navigation">
+
+        <button id="continue-button"
+                class="continue-button"
+                type="button"
+                disabled>
+
+            Continue &#8594;
+
+        </button>
+
+    </nav>
+
+</section>
+
+
+
+<!-- =====================================
+     STAGE 3: THE UNBREAKABLE BOND
+====================================== -->
+
+<section id="screen-three"
+         class="screen weapons-screen"
+         hidden>
+
+    <!-- Spiritual Awakening Instructions -->
+
+    <header class="weapons-heading">
+
+        <p class="weapons-instruction">
+
+            Touch a weapon to awaken
+            its spiritual energy.
+
+        </p>
+
+    </header>
+
+
+    <!-- =================================
+         SPIRITUAL WEAPONS
+    ================================== -->
+
+    <div class="weapons-display">
+
+
+        <!-- PURPLE FOLDING FAN -->
+
+        <div class="weapon-panel fan-panel">
+
+            <div class="weapon-aura fan-aura"
+                 aria-hidden="true">
+            </div>
+
+            <button id="fan-button"
+                    class="weapon-button fan-button"
+                    type="button"
+                    aria-label="Awaken the folding fan">
+
+                <img
+                    src="images/fan.png"
+                    class="weapon-image fan-image"
+                    alt="Purple spiritual folding fan"
+                >
+
+            </button>
+
+            <!-- Sakura Burst Container -->
+
+            <div id="fan-particles"
+                 class="weapon-particles"
+                 aria-hidden="true">
+            </div>
+
+            <span class="weapon-touch-hint">
+
+                Touch to awaken
+
+            </span>
+
+        </div>
+
+
+        <!-- ELECTRIC BLUE KATANA -->
+
+        <div class="weapon-panel katana-panel">
+
+            <div class="weapon-aura katana-aura"
+                 aria-hidden="true">
+            </div>
+
+            <button id="katana-button"
+                    class="weapon-button katana-button"
+                    type="button"
+                    aria-label="Awaken the katana">
+
+                <img
+                    src="images/katana.png"
+                    class="weapon-image katana-image"
+                    alt="Electric blue spiritual katana"
+                >
+
+            </button>
+
+
+            <!-- Lightning Burst -->
+
+            <svg class="katana-lightning"
+                 viewBox="0 0 200 350"
+                 preserveAspectRatio="none"
+                 aria-hidden="true">
+
+                <g class="katana-lightning-glow">
+
+                    <path d="
+                        M170 0
+                        L100 85
+                        L140 70
+                        L55 185
+                        L95 165
+                        L20 300
+                    "/>
+
+                    <path d="
+                        M100 85
+                        L35 50
+                        L10 120
+                    "/>
+
+                    <path d="
+                        M55 185
+                        L150 230
+                        L110 345
+                    "/>
+
+                </g>
+
+                <g class="katana-lightning-core">
+
+                    <path d="
+                        M170 0
+                        L100 85
+                        L140 70
+                        L55 185
+                        L95 165
+                        L20 300
+                    "/>
+
+                    <path d="
+                        M100 85
+                        L35 50
+                        L10 120
+                    "/>
+
+                    <path d="
+                        M55 185
+                        L150 230
+                        L110 345
+                    "/>
+
+                </g>
+
+            </svg>
+
+
+            <!-- Electric Energy Particles -->
+
+            <div id="katana-particles"
+                 class="weapon-particles"
+                 aria-hidden="true">
+            </div>
+
+            <span class="weapon-touch-hint">
+
+                Touch to awaken
+
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         STATIONARY MASK AND TITLE
+    ================================== -->
+
+    <div class="bond-emblem">
+
+        <img
+            src="images/mask.png"
+            class="bond-mask"
+            alt="Soul Society spiritual mask"
+        >
+
+        <h2 class="bond-title">
+
+            The Unbreakable Bond
+
+        </h2>
+
+        <div class="bond-divider"
+             aria-hidden="true">
+
+            <span></span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         NAVIGATION
+    ================================== -->
+
+    <nav class="weapons-navigation">
+
+        <button id="weapons-continue"
+                class="continue-button"
+                type="button">
+
+            Continue &#8594;
+
+        </button>
+
+    </nav>
+
+</section>
+
+<!-- =====================================
+     STAGE 4: SOUL SOCIETY SPECIAL REWARD
+====================================== -->
+
+<section id="screen-four"
+         class="screen reward-screen"
+         hidden>
+
+
+    <!-- =================================
+         SUBTLE SPIRITUAL BACKGROUND
+    ================================== -->
+
+    <div class="reward-background"
+         aria-hidden="true">
+
+        <div class="reward-purple-energy">
+        </div>
+
+        <div class="reward-blue-energy">
+        </div>
+
+        <div id="reward-petals">
+        </div>
+
+        <div id="reward-particles">
+        </div>
+
+
+        <!-- Subtle Electric Blue Lightning -->
+
+        <svg class="reward-lightning"
+             viewBox="0 0 100 500"
+             preserveAspectRatio="none">
+
+            <path d="
+                M100 0
+                L55 90
+                L80 75
+                L35 180
+            "/>
+
+            <path d="
+                M100 280
+                L60 350
+                L85 335
+                L40 440
+            "/>
+
+        </svg>
+
+    </div>
+
+
+    <!-- =================================
+         REWARD CONTENT
+    ================================== -->
+
+    <div class="reward-content">
+
+
+        <!-- SOUL SOCIETY HEADING -->
+
+        <header class="reward-heading
+                       reward-reveal-item">
+
+            <p class="reward-society-label">
+
+                SOUL SOCIETY
+
+            </p>
+
+            <h2 class="reward-title">
+
+                Special Reward
+
+            </h2>
+
+            <div class="reward-divider"
+                 aria-hidden="true">
+
+                <span></span>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================
+             CHRISTMAS MESSAGE
+        ================================== -->
+
+        <div class="reward-message
+                    reward-reveal-item">
+
+            <h3 class="reward-greeting">
+
+                Merry Christmas,
+                Little Brother!
+
+            </h3>
+
+            <p>
+
+                Even a Soul Reaper deserves
+                a break from saving the world.
+
+            </p>
+
+            <p>
+
+                Consider this your special
+                reward from the Soul Society.
+                No missions, no captain's
+                orders&mdash;just a little
+                something to spend on
+                whatever your heart desires.
+
+            </p>
+
+        </div>
+
+
+        <!-- =================================
+             SPECIAL REWARD PNG
+        ================================== -->
+
+        <div class="reward-artwork
+                    reward-reveal-item">
+
+            <div class="reward-artwork-glow"
+                 aria-hidden="true">
+            </div>
+
+            <img
+                src="images/special-reward.png"
+                class="special-reward-image"
+                alt="Your special reward from the Soul Society"
+            >
+
+        </div>
+
+
+        <!-- =================================
+             CLOSING REWARD MESSAGE
+        ================================== -->
+
+        <div class="reward-closing
+                    reward-reveal-item">
+
+            <p class="reward-closing-first">
+
+                Spend it how you wish.
+
+            </p>
+
+            <p class="reward-closing-second">
+
+                You've earned a break,
+                Soul Reaper.
+
+            </p>
+
+            <div class="reward-divider"
+                 aria-hidden="true">
+
+                <span></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             CONTINUE TO FINAL SCREEN
+        ================================== -->
+
+        <nav class="reward-navigation
+                    reward-reveal-item">
+
+            <button id="reward-continue"
+                    class="continue-button"
+                    type="button"
+                    disabled>
+
+                Continue &#8594;
+
+            </button>
+
+        </nav>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     STAGE 5: THE FINAL FAREWELL
+====================================== -->
+
+<section id="screen-five"
+         class="screen farewell-screen"
+         hidden>
+
+
+    <!-- =================================
+         FINAL SIBLING ARTWORK
+    ================================== -->
+
+    <div class="farewell-scene">
+
+
+        <!-- Original Walking Artwork -->
+
+        <div class="farewell-artwork-layer">
+
+            <img
+                src="images/sibling-journey.png"
+                class="farewell-artwork"
+                alt="Sierra and Aiden walking away together"
+            >
+
+        </div>
+
+
+        <!-- Personal Signature PNG -->
+
+        <div class="farewell-signature-layer">
+
+            <img
+                src="images/sister-signature.png"
+                class="farewell-signature"
+                alt="Love always, your big sister"
+            >
+
+        </div>
+
+
+    </div>
+
+  <button
+    id="farewell-replay"
+    class="continue-button farewell-replay"
+    type="button"
+    onclick="window.location.reload()">
+    &#8635; Replay Delivery
+</button>
+  
+</section>
+
+<!-- END OF STAGE 5 -->
+<script src="script.js"></script>
+
+</body>
+</html>
